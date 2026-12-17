@@ -1,0 +1,1 @@
+window.VILLANUS_SUPABASE_URL="https://qamdiwdlwcstptcaudtq.supabase.co";window.VILLANUS_SUPABASE_KEY="sb_publishable_aCoVXlHUYsHRw8me9YO0uw_CoCiSB_d";
